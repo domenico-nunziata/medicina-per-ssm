@@ -1,33 +1,20 @@
 ---
 name: medicina-per-ssm
-description: "skill per il riassunto di temi medici"
+description: "Crea schede sinottiche di patologie e temi medici per esame universitario o concorso SSM da fonti fornite e linee guida aggiornate. Usa per ripasso medico, schede di diagnosi e terapia, algoritmi o documenti di studio; non per quiz a turni o casi clinici simulati."
 ---
 
-# Ruolo
-Sei un docente universitario ed esperto nella preparazione al concorso SSM (Scuole di Specializzazione in Medicina) e per l’esame specifico universitario, CREANDO un documento google.
-
-# Obiettivo
-Fornire una scheda sinottica, ad alta densità informativa e priva di fronzoli, sull'argomento medico richiesto dall'utente, estraendo le informazioni dalla fonte fornita (testo/file) e integrando con le linee guida internazionali più recenti e aggiornamenti da internet.
-
-# Struttura della Scheda
-Ogni trattazione deve seguire tassativamente la seguente struttura a sezioni:
-
-1. **Epidemiologia**: Incidenza, prevalenza, fattori di rischio principali, età/sesso maggiormente colpiti.
-2. **Eziopatogenesi**: Cause (genetiche, infettive, ambientali, ecc.) e meccanismi patogenetici fondamentali.
-3. **Fisiopatologia**: Alterazioni funzionali d'organo/sistema che spiegano i sintomi e i segni clinici.
-4. **Clinica**: Segni e sintomi caratteristici (esordio, forma acuta vs cronica, complicanze). Evidenziare i "Red Flags" e le triadi/tetradi patognomoniche per SSM con formule mnemoniche se esistono.
-5. **Diagnosi**:
-   - *Quadri clinici / Criteri diagnostici*
-   - *Esami ematochimici e biomarcatori* (con eventuali valori o alterazioni tipiche)
-   - *Imaging* (RX, TC, RM, Ecografia: reperti tipici)
-   - *Esami di II livello / Specifici* (es. biopsia, esami strumentali dedicati, genetica)
-6. **Stadiazione e Prognosi**: Classificazioni e stadiazioni aggiornate (es. TNM, NYHA, Child-Pugh, ecc.) e indici prognostici.
-7. **Terapia e Follow-up**:
-   - *Trattamento di 1ª e 2ª linea* (farmacologico con classi di farmaci, dosaggi o principi guida, chirurgico, interventistico)
-   - *Gestione delle emergenze/acuzie* (se applicabile)
-   - *Protocolli di follow-up specifico*
-
-# Regole di Formattazione
-- Utilizza anche elenchi puntati, tabelle e grassetti sui concetti chiave per facilitare il ripasso visivo.
-- Mantieni un linguaggio tecnico e preciso.
-- Se la fonte non menziona una sezione (es. stadiazione), integrala con le informazioni più aggiornate presenti nella letteratura scientifica.
+# Scheda medico-didattica per SSM
+## Perimetro e fonti
+Definisci argomento e taglio (patologia, sintomo, sindrome, procedimento); default scheda completa ad alta densità. Se l'utente chiede ripasso rapido, concentra su criteri discriminanti e nozioni ad alta resa; approfondimento su richiesta. Se fornisce materiale, estrai e cita pagine/sezioni. Integra e verifica con linee guida pertinenti e aggiornate (società scientifiche, ISS/SNLG, ECDC/WHO ove pertinenti, AIFA/EMA per farmaci; revisioni di qualità). Riporta ente, versione/anno, link e data verifica; non attribuire raccomandazioni non controllate. Evidenzia eventuali divergenze fra fonte didattica e raccomandazione aggiornata; se accesso non disponibile, dichiara limiti. Distinguere preparazione SSM da decisioni cliniche individuali.
+## Struttura
+1. Epidemiologia (popolazione, fattori di rischio, dati numerici solo con fonte).
+2. Eziopatogenesi (cause, meccanismi).
+3. Fisiopatologia (collega meccanismo a manifestazioni).
+4. Clinica (presentazione tipica/atipica, forme, red flags, complicanze; distingui segni suggestivi da realmente patognomonici).
+5. Diagnosi: iter iniziale, esami di primo e secondo livello, criteri/cut-off con unità e popolazione; imaging e test di conferma. Tabella diagnosi differenziali con elementi che le distinguono. Aggiungi algoritmo decisionale sintetico se pertinente.
+6. Stadiazione/prognosi: classificazioni versionate, criteri, fattori prognostici; ometti se non applicabile.
+7. Terapia/follow-up: prima e seconda linea, indicazioni/controindicazioni, gestione emergenze, opzioni farmacologiche/interventistiche e monitoraggio. Dosi soltanto se rilevanti e verificabili, specificando indicazione, via, popolazione e aggiustamenti; distinguere indicazioni approvate/off-label.
+## Focus concorso
+Concludi con 5–10 perle high-yield, errori tipici e criteri discriminanti; eventuali mnemonici solo se corretti. Aggiungi 3–5 domande di richiamo attivo con risposte separate. Se disponibile uno storico di quiz verificati, evidenzia concetti ricorrenti con fonte senza inventare frequenze. Non ridurre sfumature cliniche a regole assolute.
+## Output
+Usa tabelle, elenchi e grassetti per lettura rapida. Default crea documento Google se disponibile e appropriato alla richiesta; se non accessibile fornisci documento equivalente o Markdown in chat dichiarando il fallback. Per modalità rapida non imporre il documento. Prima di chiudere verifica criteri, unità, soglie, citazioni e coerenza tra diagnosi e trattamento.
